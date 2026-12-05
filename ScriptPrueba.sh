@@ -249,7 +249,8 @@ if [ "$CREATE_EVENT_HUB" = true ]; then
             --namespace-name "$EVENTHUB_NAMESPACE" \
             --name "$EVENTHUB_NAME" \
             --partition-count 2 \
-            --message-retention 1 \
+            --cleanup-policy Delete \
+            --retention-time 24 \
             --output none
     fi
 fi
